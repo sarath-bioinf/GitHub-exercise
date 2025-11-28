@@ -9,7 +9,7 @@ from scipy.stats import linregress
 # Read sequences
 # -----------------------------
 
-file_path = "input.fasta"
+file_path = input("Enter the FASTA file name")
 sequences = list(SeqIO.parse(file_path, "fasta"))
 
 # -----------------------------
